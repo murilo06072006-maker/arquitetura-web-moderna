@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Exemplo de produto descrito em RDF (Web Semântica)
+  Um agente inteligente consegue interpretar este arquivo
+  e saber que o produto é um tênis de corrida da Nike,
+  custa R$299,90 e pertence à categoria "Calçados > Corrida".
+-->
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:schema="http://schema.org/"
+  xmlns:loja="http://minhaloja.com/vocab#">
+
+  <rdf:Description rdf:about="http://minhaloja.com/produto/tenis-air-zoom-001">
+    <rdf:type rdf:resource="http://schema.org/Product"/>
+    <schema:name>Tênis Nike Air Zoom — Corrida</schema:name>
+    <schema:brand>Nike</schema:brand>
+    <schema:description>Tênis leve e responsivo, ideal para corridas de longa distância.</schema:description>
+    <schema:price>299.90</schema:price>
+    <schema:priceCurrency>BRL</schema:priceCurrency>
+    <loja:categoria>Calçados &gt; Corrida</loja:categoria>
+    <loja:estoque>3</loja:estoque>
+    <loja:disponivel>true</loja:disponivel>
+  </rdf:Description>
+
+</rdf:RDF>
